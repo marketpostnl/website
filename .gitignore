@@ -1,0 +1,18 @@
+# Environment variables (including API keys)
+.env
+.env.local
+.env.*.local
+
+# Node.js dependencies
+node_modules/
+.pnp.js
+.pnprun-cache.json
+
+# IDE settings
+.idea/
+.vscode/settings_user.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

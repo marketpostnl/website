@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MarketPost — Scherpe websites voor ondernemers die vooruit willen</title>
+  <meta name="description" content="Betaalbare moderne websites voor zzp'ers en kleine bedrijven in heel Nederland. Compleet, snel en zonder gedoe. Live binnen 7 werkdagen, vanaf €300.">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<!--
+  MarketPost homepage. Each <section> is self-contained so it maps to an Odoo
+  snippet. Visible copy carries data-i18n keys; js/main.js swaps NL/EN, drives
+  motion modes, the process scroll story, pricing toggle, FAQ and mobile menu.
+-->
+<div class="mp-root" id="mp-root" data-theme="paper" data-screen-label="Homepage">
+
+  <a href="#main" class="mp-skip" data-i18n="skip">Naar inhoud</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="mp-header">
+    <div class="mp-header__inner">
+      <nav class="mp-nav" aria-label="Hoofdnavigatie" data-i18n-aria="navAria">
+        <a href="#top" class="mp-brand" aria-label="MarketPost — home">
+          <span class="mp-brand__mark" aria-hidden="true"><span></span></span>
+          <span class="mp-brand__name">MarketPost</span>
+        </a>
+
+        <div class="mp-nav__links" data-desktop-nav>
+          <a href="#proces" class="mp-nav__link" data-i18n="navProcess">Werkwijze</a>
+          <a href="#diensten" class="mp-nav__link" data-i18n="navServices">Diensten</a>
+          <a href="#cases" class="mp-nav__link" data-i18n="navCases">Cases</a>
+          <a href="#pakketten" class="mp-nav__link" data-i18n="navPricing">Pakketten</a>
+        </div>
+
+        <div class="mp-nav__right">
+          <div class="mp-nav__controls" data-nav-controls>
+            <div class="seg-group" role="group" aria-label="Taal" data-i18n-aria="langLabel">
+              <button type="button" class="seg is-active" data-lang="nl" aria-pressed="true" lang="nl">NL</button>
+              <button type="button" class="seg" data-lang="en" aria-pressed="false" lang="en">EN</button>
+            </div>
+            <div class="a11y" data-a11y>
+              <button type="button" class="a11y__btn" data-a11y-toggle aria-expanded="false" aria-haspopup="true" aria-label="Weergave-instellingen" data-i18n-aria="settingsLabel">
+                <span class="a11y__icon" aria-hidden="true">
+                  <span class="a11y__bar"><span class="a11y__knob a11y__knob--l"></span></span>
+                  <span class="a11y__bar"><span class="a11y__knob a11y__knob--r"></span></span>
+                </span>
+              </button>
+              <div class="a11y__panel" role="menu" aria-label="Weergave-instellingen" data-i18n-aria="settingsLabel">
+                <div class="a11y__title" data-i18n="motionTitle">Beweging</div>
+                <button type="button" class="a11y__opt is-active" role="menuitemradio" data-motion="full" aria-checked="true"><span data-i18n="motionFull">Alles aan</span><span class="a11y__check" aria-hidden="true">✓</span></button>
+                <button type="button" class="a11y__opt" role="menuitemradio" data-motion="reduced" aria-checked="false"><span data-i18n="motionReduced">Scroll-animaties uit</span><span class="a11y__check" aria-hidden="true"></span></button>
+                <button type="button" class="a11y__opt" role="menuitemradio" data-motion="off" aria-checked="false"><span data-i18n="motionOff">Alles uit</span><span class="a11y__check" aria-hidden="true"></span></button>
+              </div>
+            </div>
+          </div>
+          <a href="https://www.marketpost.nl/contactus" rel="noopener" class="mp-nav__cta" data-desktop-nav data-i18n="navIntake">Plan intake</a>
+          <button type="button" class="mp-nav__burger" data-mobile-trigger data-mobile-toggle aria-expanded="false" aria-label="Menu openen" data-i18n-aria="menuLabel">
+            <span aria-hidden="true"></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE OVERLAY ============ -->
+  <div class="mp-mobile" role="dialog" aria-modal="true" aria-label="Menu" data-mobile-panel data-i18n-aria="menuLabel">
+    <button type="button" class="mp-mobile__close" data-mobile-toggle aria-label="Menu sluiten" data-i18n-aria="closeLabel">✕</button>
+    <a href="#proces" class="mp-mobile__link" data-mobile-link data-i18n="navProcess">Werkwijze</a>
+    <a href="#diensten" class="mp-mobile__link" data-mobile-link data-i18n="navServices">Diensten</a>
+    <a href="#cases" class="mp-mobile__link" data-mobile-link data-i18n="navCases">Cases</a>
+    <a href="#pakketten" class="mp-mobile__link" data-mobile-link data-i18n="navPricing">Pakketten</a>
+    <div class="mp-mobile__tools">
+      <div class="mp-mobile__lang" role="group" aria-label="Taal" data-i18n-aria="langLabel">
+        <button type="button" class="mseg is-active" data-lang="nl" aria-pressed="true">Nederlands</button>
+        <button type="button" class="mseg" data-lang="en" aria-pressed="false">English</button>
+      </div>
+      <div>
+        <div class="mp-mobile__subtitle" data-i18n="motionTitle">Beweging</div>
+        <div class="mp-mobile__motion">
+          <button type="button" class="mopt is-active" role="radio" data-motion="full" aria-checked="true"><span data-i18n="motionFull">Alles aan</span><span class="a11y__check" aria-hidden="true">✓</span></button>
+          <button type="button" class="mopt" role="radio" data-motion="reduced" aria-checked="false"><span data-i18n="motionReduced">Scroll-animaties uit</span><span class="a11y__check" aria-hidden="true"></span></button>
+          <button type="button" class="mopt" role="radio" data-motion="off" aria-checked="false"><span data-i18n="motionOff">Alles uit</span><span class="a11y__check" aria-hidden="true"></span></button>
+        </div>
+      </div>
+      <a href="https://www.marketpost.nl/contactus" rel="noopener" class="mp-mobile__cta" data-mobile-link data-i18n="intakeFull">Plan een gratis intake</a>
+    </div>
+  </div>
+
+  <main id="main">
+  <!-- ============ HERO ============ -->
+  <section id="top" class="mp-hero" aria-labelledby="hero-heading">
+    <div class="mp-hero__badge" data-reveal>
+      <span class="mp-hero__dot" aria-hidden="true"></span>
+      <span data-i18n="heroBadge">Webdesign voor zzp &amp; klein MKB · Nederland</span>
+    </div>
+    <h1 id="hero-heading" class="mp-hero__title">
+      <span data-reveal data-reveal-d="0" data-i18n="heroL1">Scherpe websites</span>
+      <span data-reveal data-reveal-d="80" data-i18n="heroL2">voor ondernemers</span>
+      <span data-reveal data-reveal-d="160"><span data-i18n="heroL3pre">die </span><span class="mp-hero__em"><span data-i18n="heroL3word">vooruit</span><span class="mp-hero__underline" aria-hidden="true"></span></span><span data-i18n="heroL3suf"> willen.</span></span>
+    </h1>
+    <div class="mp-hero__row">
+      <p class="mp-hero__lead" data-reveal data-reveal-d="240"><span data-i18n="heroSubA">Compleet, snel en zonder gedoe. Inclusief hosting, domein en e-mail. </span><strong data-i18n="heroSubStrong">Live binnen 7 werkdagen, vanaf €300.</strong><span data-i18n="heroSubB"> Geen ingewikkelde trajecten, geen verborgen kosten.</span></p>
+      <div class="mp-hero__actions" data-reveal data-reveal-d="320">
+        <a href="https://www.marketpost.nl/contactus" rel="noopener" class="btn btn-primary" data-i18n="heroCtaPrimary">Plan een gratis intake →</a>
+        <a href="#pakketten" class="btn btn-secondary" data-i18n="heroCtaSecondary">Bekijk pakketten</a>
+      </div>
+    </div>
+
+    <!-- product preview -->
+    <div class="mp-preview" data-reveal data-reveal-scale>
+      <div class="mp-preview__frame" data-parallax="-22" role="img" aria-label="Voorbeeld van een moderne website gebouwd door MarketPost" data-i18n-aria="previewAlt">
+        <div class="mp-preview__bar">
+          <span class="mp-preview__tl" aria-hidden="true" style="background:#ff5f57"></span>
+          <span class="mp-preview__tl" aria-hidden="true" style="background:#febc2e"></span>
+          <span class="mp-preview__tl" aria-hidden="true" style="background:#28c840"></span>
+          <span class="mp-preview__url" data-i18n="previewUrl">jouwbedrijf.nl</span>
+          <span class="mp-preview__score" data-i18n="previewScore">100/100 · mobielvriendelijk</span>
+        </div>
+        <div class="mp-preview__body">
+          <div class="mp-preview__left">
+            <div class="mp-preview__accentbar" aria-hidden="true"></div>
+            <div class="mp-preview__headline"><span data-i18n="previewT1">Jouw vak,</span><br><span data-i18n="previewT2">online sterk</span><br><span data-i18n="previewT3">neergezet.</span></div>
+            <div class="mp-skel mp-skel--80" aria-hidden="true"></div>
+            <div class="mp-skel mp-skel--60" aria-hidden="true"></div>
+            <div class="mp-preview__btns" aria-hidden="true"><div></div><div></div></div>
+          </div>
+          <div class="mp-preview__right">
+            <span class="mp-preview__imgtag" data-i18n="previewImg">jouw beeld / productfoto</span>
+          </div>
+        </div>
+      </div>
+      <div class="mp-preview__chip" data-parallax="34">
+        <span class="mp-preview__chip-n">7</span>
+        <span class="mp-preview__chip-t"><span data-i18n="chipL1">werkdagen</span><br><span data-i18n="chipL2">tot live</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRUST MARQUEE ============ -->
+  <section class="mp-marquee" aria-label="Alles inbegrepen, niets om over na te denken" data-i18n-aria="marqueeLead">
+    <div class="mp-marquee__head">
+      <span class="mp-marquee__lead" data-i18n="marqueeLead">Alles inbegrepen, niets om over na te denken</span>
+      <span class="mp-marquee__rule" aria-hidden="true"></span>
+    </div>
+    <div class="mp-marquee__track" aria-hidden="true" data-marquee>
+      <div class="mp-marquee__set" data-marquee-set></div>
+      <div class="mp-marquee__set" data-marquee-set></div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="mp-stats" aria-label="MarketPost">
+    <div class="mp-stats__grid">
+      <div data-reveal data-reveal-d="0">
+        <div class="mp-stat__num">€300</div>
+        <div class="mp-stat__label" data-i18n="stat1">vaste startprijs, geen verrassingen</div>
+      </div>
+      <div data-reveal data-reveal-d="80">
+        <div class="mp-stat__num">7<span class="mp-stat__unit" data-i18n="stat2unit"> dagen</span></div>
+        <div class="mp-stat__label" data-i18n="stat2">van intake tot live website</div>
+      </div>
+      <div data-reveal data-reveal-d="160">
+        <div class="mp-stat__num"><span data-i18n="rating">5,0</span><span class="mp-stat__unit--accent"> ★</span></div>
+        <div class="mp-stat__label" data-i18n="stat3">gemiddelde klantbeoordeling</div>
+      </div>
+      <div data-reveal data-reveal-d="240">
+        <div class="mp-stat__num">100%</div>
+        <div class="mp-stat__label" data-i18n="stat4">mobielvriendelijk &amp; vindbaar</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DIENSTEN ============ -->
+  <section id="diensten" class="mp-diensten" aria-labelledby="diensten-heading">
+    <div class="mp-section-head">
+      <div>
+        <div class="eyebrow" data-reveal data-i18n="dienstenEyebrow">Wat je krijgt</div>
+        <h2 id="diensten-heading" class="mp-diensten__h2" data-reveal data-i18n="dienstenH2">Niet alleen mooi. Gebouwd om te werken.</h2>
+      </div>
+      <p class="mp-diensten__intro" data-reveal data-i18n="dienstenIntro">Design, techniek en beheer in één hand. Wij leveren een complete website én houden alles draaiend, zodat jij je op je vak kunt richten.</p>
+    </div>
+    <div class="mp-cards">
+      <article class="mp-card mp-card--surface mp-card--c1" data-reveal data-reveal-d="0">
+        <div class="mp-card__icon" aria-hidden="true">D</div>
+        <h3 class="mp-card__title" data-i18n="card1Title">Design dat vertrouwen wekt</h3>
+        <p class="mp-card__body mp-card__body--c1" data-i18n="card1Body">Een goede website is niet alleen mooi. Hij straalt ook vertrouwen uit. Wij ontwerpen overzichtelijke, moderne sites die passen bij jouw bedrijf en bezoekers omzetten in klanten.</p>
+        <div class="mp-card__tags">
+          <span class="mp-tag" data-i18n="card1Tag1">Maatwerk lay-out</span>
+          <span class="mp-tag" data-i18n="card1Tag2">Conversiegericht</span>
+        </div>
+      </article>
+      <article class="mp-card mp-card--deep mp-card--c2" data-reveal data-reveal-d="100">
+        <div class="mp-card__icon" aria-hidden="true">T</div>
+        <h3 class="mp-card__title mp-card__title--light" data-i18n="card2Title">Techniek die snel &amp; veilig is</h3>
+        <p class="mp-card__body mp-card__body--light" data-i18n="card2Body">Snelle, veilige en mobielvriendelijke websites op een sterke basis. Inclusief hosting, domein, SSL en een professioneel e-mailadres.</p>
+      </article>
+      <article class="mp-card mp-card--surface mp-card--c3" data-reveal data-reveal-d="60">
+        <div class="mp-card__icon" aria-hidden="true">K</div>
+        <h3 class="mp-card__title" data-i18n="card3Title">Kwaliteit tot in de details</h3>
+        <p class="mp-card__body" data-i18n="card3Body">Elke website wordt zorgvuldig getest voordat hij live gaat. Professioneel, betrouwbaar en klaar om mee te groeien.</p>
+      </article>
+      <article class="mp-card mp-card--surface mp-card--c4" data-reveal data-reveal-d="160">
+        <div class="mp-card__c4-row">
+          <div>
+            <div class="mp-card__icon" aria-hidden="true">∞</div>
+            <h3 class="mp-card__title" data-i18n="card4Title">Beheer &amp; doorlopende zorg</h3>
+            <p class="mp-card__body mp-card__body--c4" data-i18n="card4Body">Met ons service-abonnement regelen we e-mail, domein en hosting volledig. Gaat er iets mis? Wij helpen je snel verder.</p>
+          </div>
+          <div class="mp-card__price">
+            <div class="mp-card__price-n">€20</div>
+            <div class="mp-card__price-l" data-i18n="card4PerMonth">per maand</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ PROCES (sticky storytelling) ============ -->
+  <section id="proces" class="mp-proces" aria-labelledby="proces-heading">
+    <div class="mp-proces__sticky">
+      <div class="mp-proces__inner" data-process-inner>
+        <div>
+          <div class="mp-proces__eyebrow" data-i18n="procEyebrow">Onze werkwijze</div>
+          <h2 id="proces-heading" class="mp-proces__h2"><span data-i18n="procH2a">In vier stappen</span><br><span data-i18n="procH2b">van idee tot live.</span></h2>
+          <div class="mp-rails">
+            <div class="mp-rail" data-step-rail="0">
+              <span class="mp-rail__n">01</span>
+              <span class="mp-rail__bar" aria-hidden="true"><span class="mp-rail__fill" data-rail-fill="0"></span></span>
+              <span class="mp-rail__label" data-i18n="step1">Inventarisatie</span>
+            </div>
+            <div class="mp-rail" data-step-rail="1">
+              <span class="mp-rail__n">02</span>
+              <span class="mp-rail__bar" aria-hidden="true"><span class="mp-rail__fill" data-rail-fill="1"></span></span>
+              <span class="mp-rail__label" data-i18n="step2">Structuur &amp; stijl</span>
+            </div>
+            <div class="mp-rail" data-step-rail="2">
+              <span class="mp-rail__n">03</span>
+              <span class="mp-rail__bar" aria-hidden="true"><span class="mp-rail__fill" data-rail-fill="2"></span></span>
+              <span class="mp-rail__label" data-i18n="step3">Bouw &amp; inhoud</span>
+            </div>
+            <div class="mp-rail" data-step-rail="3">
+              <span class="mp-rail__n">04</span>
+              <span class="mp-rail__bar" aria-hidden="true"><span class="mp-rail__fill" data-rail-fill="3"></span></span>
+              <span class="mp-rail__label" data-i18n="step4">Livegang</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="mp-proces__stage" data-proc-stage>
+            <div class="mp-panel" data-step-panel="0">
+              <div class="mp-panel__num" aria-hidden="true">01</div>
+              <h3 class="mp-panel__h3" data-i18n="step1">Inventarisatie</h3>
+              <p class="mp-panel__p" data-i18n="panel1">We starten met een korte intake van zo’n 20 minuten. Samen bespreken we je doelen, wensen en voorbeeldsites, zodat we precies weten waar we naartoe werken.</p>
+            </div>
+            <div class="mp-panel" data-step-panel="1">
+              <div class="mp-panel__num" aria-hidden="true">02</div>
+              <h3 class="mp-panel__h3" data-i18n="step2">Structuur &amp; stijl</h3>
+              <p class="mp-panel__p" data-i18n="panel2">Wij ontwerpen de navigatie en lay-out die bij je bedrijf passen. Jij levert je logo, teksten en basisinformatie aan. Wij maken er een helder geheel van.</p>
+            </div>
+            <div class="mp-panel" data-step-panel="2">
+              <div class="mp-panel__num" aria-hidden="true">03</div>
+              <h3 class="mp-panel__h3" data-i18n="step3">Bouw &amp; inhoud</h3>
+              <p class="mp-panel__p" data-i18n="panel3">We vullen de pagina’s, richten je formulieren in en activeren hosting en domein. Alles wordt zorgvuldig opgebouwd en getest op elk apparaat.</p>
+            </div>
+            <div class="mp-panel" data-step-panel="3">
+              <div class="mp-panel__num" aria-hidden="true">04</div>
+              <h3 class="mp-panel__h3" data-i18n="step4">Livegang</h3>
+              <p class="mp-panel__p" data-i18n="panel4">Binnen 7 werkdagen zetten we je website online en doen we een laatste test. Daarna houden we, als je wilt, alles voor je draaiend.</p>
+            </div>
+          </div>
+          <div class="mp-proces__controls" data-proc-controls>
+            <button type="button" class="mp-proces__prev" data-proc-prev aria-label="Vorige stap" data-i18n-aria="procPrev">←</button>
+            <button type="button" class="mp-proces__next" data-proc-next aria-label="Volgende"><span data-i18n="procNext">Volgende</span> <span aria-hidden="true">→</span></button>
+            <div class="mp-proces__meta">
+              <span class="mp-proces__counter" data-proc-counter>01 / 04</span>
+              <span class="mp-proces__hint" data-i18n="procHint">Klik op de pijlen om door de stappen te bladeren</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CASES ============ -->
+  <section id="cases" class="mp-cases" aria-labelledby="cases-heading">
+    <div class="mp-section-head mp-cases__head">
+      <div>
+        <div class="eyebrow" data-reveal data-i18n="casesEyebrow">Recent werk</div>
+        <h2 id="cases-heading" class="mp-cases__h2" data-reveal data-i18n="casesH2">Sites die we onlangs live brachten.</h2>
+      </div>
+      <a href="https://www.marketpost.nl/contactus" rel="noopener" class="mp-cases__more" data-reveal data-i18n="beTheNext">Word de volgende →</a>
+    </div>
+    <div class="mp-cases__grid" data-case-grid></div>
+  </section>
+
+  <!-- ============ PRICING ============ -->
+  <section id="pakketten" class="mp-pricing" aria-labelledby="pricing-heading">
+    <div class="mp-pricing__inner">
+      <div class="mp-pricing__head">
+        <div class="eyebrow" data-reveal data-i18n="pricingEyebrow">Prijspakketten</div>
+        <h2 id="pricing-heading" class="mp-pricing__h2" data-reveal data-i18n="pricingH2">Heldere pakketten voor elke fase van groei.</h2>
+      </div>
+      <p class="mp-pricing__intro" data-reveal data-i18n="pricingIntro">Of je nu net begint of klaar bent om op te schalen, kies het pakket dat past. Vaste prijzen, geen verrassingen achteraf.</p>
+
+      <div class="mp-pricing__grid">
+        <!-- Start -->
+        <div class="mp-plan" data-reveal data-reveal-d="0">
+          <div class="mp-plan__head">
+            <h3 class="mp-plan__name" data-i18n="startName">Start</h3>
+            <span class="mp-plan__aud" data-i18n="startAud">zzp &amp; klein</span>
+          </div>
+          <div class="mp-plan__price"><span class="mp-plan__from" data-i18n="vanaf">vanaf</span><span class="mp-plan__amount">€299</span></div>
+          <p class="mp-plan__desc" data-i18n="startDesc">Voor zzp en kleine bedrijven die snel professioneel online willen.</p>
+          <a href="https://www.marketpost.nl/contactus" rel="noopener" class="mp-plan__cta mp-plan__cta--outline" data-i18n="startCta">Kies Start</a>
+          <ul class="mp-plan__features" data-features="startFeatures"></ul>
+        </div>
+        <!-- Groei (featured) -->
+        <div class="mp-plan mp-plan--featured" data-reveal data-reveal-d="100">
+          <span class="mp-plan__badge" data-i18n="badge">Meest gekozen</span>
+          <div class="mp-plan__head">
+            <h3 class="mp-plan__name mp-plan__name--light" data-i18n="groeiName">Groei</h3>
+          </div>
+          <div class="mp-plan__price"><span class="mp-plan__from--light" data-i18n="vanaf">vanaf</span><span class="mp-plan__amount mp-plan__amount--light">€590</span></div>
+          <p class="mp-plan__desc mp-plan__desc--light" data-i18n="groeiDesc">Voor bedrijven die willen opschalen en beter gevonden willen worden.</p>
+          <a href="https://www.marketpost.nl/contactus" rel="noopener" class="mp-plan__cta mp-plan__cta--accent" data-i18n="groeiCta">Kies Groei</a>
+          <ul class="mp-plan__features mp-plan__features--light" data-features="groeiFeatures" data-features-accent></ul>
+        </div>
+        <!-- Plus -->
+        <div class="mp-plan" data-reveal data-reveal-d="200">
+          <div class="mp-plan__head">
+            <h3 class="mp-plan__name" data-i18n="plusName">Plus</h3>
+            <span class="mp-plan__aud" data-i18n="plusAud">max. impact</span>
+          </div>
+          <div class="mp-plan__price"><span class="mp-plan__from" data-i18n="vanaf">vanaf</span><span class="mp-plan__amount">€980</span></div>
+          <p class="mp-plan__desc" data-i18n="plusDesc">Voor maximale overtuigingskracht en vindbaarheid in jouw regio.</p>
+          <a href="https://www.marketpost.nl/contactus" rel="noopener" class="mp-plan__cta mp-plan__cta--outline" data-i18n="plusCta">Kies Plus</a>
+          <ul class="mp-plan__features" data-features="plusFeatures"></ul>
+        </div>
+      </div>
+
+      <!-- Service subscription -->
+      <div class="mp-sub" data-reveal>
+        <div>
+          <div class="mp-sub__badge" data-i18n="sBadge">Service-abonnement</div>
+          <h3 class="mp-sub__title" data-i18n="sTitle">E-mail, domein en hosting volledig uit handen.</h3>
+          <p class="mp-sub__desc" data-i18n="sDesc">Wij configureren en beheren je zakelijke e-mail, domeinnaam en hosting. En gaat er iets mis? Dan helpen we je snel verder.</p>
+          <div class="mp-sub__feat" data-features="sFeat"></div>
+        </div>
+        <div class="mp-sub__card">
+          <div class="mp-sub__toggle" role="group" aria-label="Facturatie" data-i18n-aria="billingLabel" data-billing>
+            <span class="mp-sub__thumb" aria-hidden="true" data-toggle-thumb></span>
+            <button type="button" class="mp-bill is-active" data-bill="month" aria-pressed="true" data-i18n="monthly">Maandelijks</button>
+            <button type="button" class="mp-bill" data-bill="year" aria-pressed="false" data-i18n="yearly">Jaarlijks −10%</button>
+          </div>
+          <div class="mp-sub__amount" data-sub-amount>€20</div>
+          <div class="mp-sub__sub" data-sub-sub data-i18n="subSubMonth">/maand · of jaarlijks met 10% korting</div>
+          <a href="https://www.marketpost.nl/contactus" rel="noopener" class="mp-sub__cta" data-i18n="sCta">Start service-abonnement</a>
+          <div class="mp-sub__fine" data-i18n="sFine">Geen verborgen kosten. Maandelijks opzegbaar.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="mp-testi" aria-labelledby="testi-heading">
+    <div class="mp-testi__head">
+      <div class="eyebrow" data-reveal data-i18n="testiEyebrow">Ervaringen</div>
+      <h2 id="testi-heading" class="mp-testi__h2" data-reveal data-i18n="testiH2">Wat onze klanten over ons zeggen.</h2>
+    </div>
+    <div class="mp-testi__grid" data-testi-grid></div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="mp-faq" aria-labelledby="faq-heading">
+    <h2 id="faq-heading" class="mp-faq__h2" data-reveal data-i18n="faqH2">Veelgestelde vragen</h2>
+    <div class="mp-faq__list" data-faq-list></div>
+  </section>
+  </main>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section id="contact" class="mp-cta" aria-labelledby="cta-heading">
+    <div class="mp-cta__bg" aria-hidden="true" data-cta-bg></div>
+    <div class="mp-cta__inner">
+      <div class="mp-cta__eyebrow" data-reveal data-i18n="ctaEyebrow">Klaar om te beginnen?</div>
+      <h2 id="cta-heading" class="mp-cta__h2" data-reveal><span data-i18n="ctaH2a">Jouw nieuwe website,</span><br><span data-i18n="ctaH2b">live binnen 7 dagen.</span></h2>
+      <p class="mp-cta__p" data-reveal data-i18n="ctaP">Plan een gratis intake van 20 minuten. We bespreken je wensen en je weet meteen wat het kost, zonder verplichtingen.</p>
+      <div class="mp-cta__actions" data-reveal>
+        <a href="https://www.marketpost.nl/contactus" rel="noopener" class="mp-cta__primary" data-i18n="ctaPrimary">Plan een gratis intake →</a>
+        <a href="mailto:info@marketpost.nl" class="mp-cta__secondary">info@marketpost.nl</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="mp-footer">
+    <div class="mp-footer__inner">
+      <div class="mp-footer__grid">
+        <div>
+          <div class="mp-footer__brand">
+            <span class="mp-brand__mark" aria-hidden="true"><span></span></span>
+            <span class="mp-brand__name">MarketPost</span>
+          </div>
+          <p class="mp-footer__tagline" data-i18n="footerTagline">Betaalbare moderne websites voor zzp’ers en kleine bedrijven in heel Nederland. Live binnen 7 werkdagen.</p>
+        </div>
+        <nav aria-label="Navigatie" data-i18n-aria="colNav">
+          <div class="mp-footer__coltitle" data-i18n="colNav">Navigatie</div>
+          <div class="mp-footer__col">
+            <a href="#top" class="mp-footer__link" data-i18n="home">Home</a>
+            <a href="#proces" class="mp-footer__link" data-i18n="navProcess">Werkwijze</a>
+            <a href="#diensten" class="mp-footer__link" data-i18n="navServices">Diensten</a>
+            <a href="#pakketten" class="mp-footer__link" data-i18n="navPricing">Pakketten</a>
+          </div>
+        </nav>
+        <div>
+          <div class="mp-footer__coltitle" data-i18n="colServices">Diensten</div>
+          <div class="mp-footer__col">
+            <a href="#diensten" class="mp-footer__link" data-i18n="svc1">Website laten maken</a>
+            <a href="#diensten" class="mp-footer__link" data-i18n="svc2">Hosting &amp; domein</a>
+            <a href="#diensten" class="mp-footer__link" data-i18n="svc3">E-mail instellen</a>
+            <a href="#diensten" class="mp-footer__link" data-i18n="svc4">SSL &amp; beveiliging</a>
+          </div>
+        </div>
+        <div>
+          <div class="mp-footer__coltitle" data-i18n="colContact">Contact</div>
+          <div class="mp-footer__col">
+            <a href="https://www.marketpost.nl/contactus" rel="noopener" class="mp-footer__link" data-i18n="freeCall">Gratis gesprek</a>
+            <a href="mailto:info@marketpost.nl" class="mp-footer__link">info@marketpost.nl</a>
+            <span class="mp-footer__muted" data-i18n="country">Nederland</span>
+          </div>
+        </div>
+      </div>
+      <div class="mp-footer__bottom">
+        <span data-i18n="copyright">© 2026 MarketPost · Alle rechten voorbehouden</span>
+        <span data-i18n="slogan">Ontworpen om vertrouwen te wekken.</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
